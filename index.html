@@ -2,7 +2,50 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Territorios Señas Centro</title>
 <meta name="theme-color" content="#1d4e89"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Territorios"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" href="icon-192.png"><link rel="manifest" href="manifest.webmanifest">
-<style>:root{--bg:#1d4e89;--ink:#10294a}*{box-sizing:border-box}html,body{margin:0;min-height:100%}body{background:var(--bg);color:#fff;font:18px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:24px 20px calc(24px + env(safe-area-inset-bottom,0px));text-align:center;min-height:100vh}img{width:128px;height:128px;border-radius:28px;box-shadow:0 8px 30px rgba(0,0,0,.25)}h1{margin:0;font-size:26px;line-height:1.2}a.go{display:block;width:100%;max-width:340px;background:#fff;color:var(--ink);text-decoration:none;font-weight:800;font-size:22px;padding:20px 16px;border-radius:18px}.tip{max-width:340px;font-size:16px;background:rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;text-align:left}.tip b{display:block;margin-bottom:4px}.tip[hidden]{display:none}</style></head>
+<style>:root{--bg:#1d4e89;--ink:#10294a}*{box-sizing:border-box}html,body{margin:0;min-height:100%}body{background:var(--bg);color:#fff;font:18px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:24px 20px calc(24px + env(safe-area-inset-bottom,0px));text-align:center;min-height:100vh}img{width:128px;height:128px;border-radius:28px;box-shadow:0 8px 30px rgba(0,0,0,.25)}h1{margin:0;font-size:26px;line-height:1.2}a.go{display:block;width:100%;max-width:340px;background:#fff;color:var(--ink);text-decoration:none;font-weight:800;font-size:22px;padding:20px 16px;border-radius:18px}.tip{max-width:340px;font-size:16px;background:rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;text-align:left}.tip b{display:block;margin-bottom:4px}.tip[hidden]{display:none}
+.help{width:100%;max-width:340px;background:#fff;color:var(--ink);border-radius:18px;text-align:left;font-size:16px}
+.help summary{cursor:pointer;padding:16px;font-weight:800;list-style:none;display:flex;align-items:center;gap:12px}
+.help summary::-webkit-details-marker{display:none}
+.help summary span{flex:1}
+.help summary::after{content:"▾";font-size:20px}
+.help[open] summary::after{content:"▴"}
+.help .q,.help li i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--bg);color:#fff;font-style:normal;font-weight:800;display:flex;align-items:center;justify-content:center}
+.help .in{padding:0 16px 16px;display:flex;flex-direction:column;gap:14px}
+.help p{margin:0}
+.err{border:1px solid #c9d3df;border-radius:10px;padding:12px;text-align:center;background:#f6f8fb}
+.err small{display:block;color:#5b6b7f}
+.help ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+.help li{display:flex;gap:12px}
+.help li div{flex:1;min-width:0}
+.help button{display:block;width:100%;margin-top:8px;padding:12px;border:2px solid var(--bg);border-radius:12px;background:#fff;color:var(--bg);font:inherit;font-weight:800}
+.help input{width:100%;margin-top:8px;padding:10px;font-size:16px;border:1px solid #c9d3df;border-radius:10px}
+:focus-visible{outline:3px solid #ffb300;outline-offset:2px}</style></head>
 <body><img src="icon-192.png" alt="Logo Territorios"><h1>Territorios Señas Centro</h1><a class="go" id="go" href="https://script.google.com/macros/s/AKfycbxQYG9N7GQWa3y4-fpQizHbjo8iFI1yrg38fKSnbuPTA4ml1t85Sf4opf37lYKmgApNHA/exec">Abrir el mapa</a>
+<details class="help" id="help"><summary><i class="q" aria-hidden="true">?</i><span>¿Te sale un error de Google?</span></summary><div class="in">
+<div class="err"><small>Google Drive</small><b>No se pudo abrir el archivo en este momento.</b></div>
+<p>Suele pasar cuando tienes <b>varias cuentas de Google</b> en el teléfono. Haz esto:</p>
+<ol>
+<li><i>1</i><div><b>Copia el enlace</b><button type="button" id="copy">Copiar enlace</button><input id="link" readonly hidden aria-label="Enlace de la app"></div></li>
+<li><i>2</i><div><b>Abre una pestaña privada</b><br><b>iPhone:</b> en Safari, abre las pestañas y elige «Privado».<br><b>Android:</b> en Chrome, menú ⋮ y «Nueva pestaña de Incógnito».</div></li>
+<li><i>3</i><div><b>Pega el enlace y entra con un solo correo</b><br>Usa el correo que le diste a quien administra la app.</div></li>
+</ol>
+<p>¿Sigue igual? Pide a quien administra la app que revise si tu correo tiene acceso.</p>
+</div></details>
 <div class="tip" id="tip"><b>Para tener el ícono en tu teléfono</b>En iPhone: toca el botón Compartir y elige «Agregar a pantalla de inicio». En Android: menú ⋮ y «Agregar a pantalla de inicio» o «Instalar app». Luego abre siempre desde ese ícono.</div>
-<script>(function(){var go=document.getElementById("go"),url=go.href;var st=(window.navigator.standalone===true)||(window.matchMedia&&window.matchMedia("(display-mode: standalone)").matches);if(st){document.getElementById("tip").hidden=true;go.textContent="Abriendo…";location.replace(url)}})();</script></body></html>
+<script>(function(){
+var $=function(id){return document.getElementById(id)},go=$("go"),url=go.href;
+var st=(window.navigator.standalone===true)||(window.matchMedia&&window.matchMedia("(display-mode: standalone)").matches);
+// Desde el ícono se abre la app sola. Si la persona vuelve atrás (por ejemplo, tras un error de Google), se queda aquí con la ayuda abierta.
+var been=false;try{been=sessionStorage.getItem("abierto")==="1"}catch(e){}
+function mark(){try{sessionStorage.setItem("abierto","1");return true}catch(e){return false}}
+function back(){go.textContent="Abrir el mapa";$("help").open=true}
+go.addEventListener("click",mark);
+window.addEventListener("pageshow",function(e){if(e.persisted)back()});
+if(st)$("tip").hidden=true;
+if(been)back();
+else if(st){go.textContent="Abriendo…";if(mark())location.href=url;else location.replace(url)}
+$("copy").onclick=function(){
+  var b=this,ok=function(){b.textContent="Enlace copiado ✓"},no=function(){var i=$("link");i.value=url;i.hidden=false;i.focus();i.select();b.textContent="Mantén presionado el enlace y cópialo"};
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(url).then(ok,no);else no();
+};
+})();</script></body></html>
